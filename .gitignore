@@ -1,0 +1,13 @@
+# folders
+build/
+dist/
+bin/
+out/
+
+# c
+*.exe
+*.o
+*.out
+*.bin
+*.elf
+
